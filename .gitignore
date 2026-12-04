@@ -1,0 +1,6 @@
+# Gerado pelo build (a Vercel roda "node build.js" e publica esta pasta)
+dist/
+node_modules/
+.vercel/
+.DS_Store
+Thumbs.db
